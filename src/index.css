@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  src: url('./fonts/Satoshi/WEB/fonts/Satoshi-Regular.woff2') format('woff2'), 
+  url('./fonts/Satoshi/WEB/fonts/Satoshi-Regular.woff') format('woff'),
+  url('./fonts/Satoshi/WEB/fonts/Satoshi-Regular.ttf') format('truetype');
+
+  font-family: 'Satoshi', sans-serif;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --font-satoshi: Satoshi, sans-serif;
+}
